@@ -7,7 +7,7 @@ This repository contains the notebook **`Preprocessing Data Mushrooms Dataset.ip
 I keep the target (*edible vs. poisonous*) and two categorical predictors (**odor**, **spore print color**), map the single-letter codes to human-readable labels, then encode to numerics for simple baselines and later one-hot modeling. I also include quick EDA bar charts, crosstabs, encoded scatter.
 
 ## Data
-- UCI dataset page: https://archive.ics.uci.edu/ml/datasets/Mushroom  
+- UCI dataset page: https://archive.ics.uci.edu/dataset/73/mushroom  
 
 ## Columns used (in this notebook)
 - **edibility** (target) — mapped from `class` (`e` = edible, `p` = poisonous)
