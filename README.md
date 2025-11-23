@@ -8,10 +8,6 @@ I keep the target (*edible vs. poisonous*) and two categorical predictors (**odo
 
 ## Data
 - UCI dataset page: https://archive.ics.uci.edu/ml/datasets/Mushroom  
-- Raw data (CSV-like, no header):  
-  https://archive.ics.uci.edu/ml/machine-learning-databases/mushroom/agaricus-lepiota.data  
-- Names / data dictionary:  
-  https://archive.ics.uci.edu/ml/machine-learning-databases/mushroom/agaricus-lepiota.names
 
 ## Columns used (in this notebook)
 - **edibility** (target) — mapped from `class` (`e` = edible, `p` = poisonous)
